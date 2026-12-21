@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "updaterProtocol": 1,
+  "product": "clube-uol-premium",
+  "scriptName": "Clube UOL Premium",
+  "version": "5.9.8",
+  "size": 819781,
+  "sha256": "9bdf0065c9d7b33bf334b78d88b8d933171b4fe6683d67b25cf497afeb957729",
+  "channel": "beta",
+  "artifact": "https://raw.githubusercontent.com/leosaquetto/uol-hunter-releases/main/dist/Hunter.js",
+  "publishedAt": "2026-10-19T21:46:20.352Z"
+}
